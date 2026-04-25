@@ -4,8 +4,6 @@
 	"description": "",
 	"license": "ISC",
 	"author": "Axmad Jitkirov",
-	"type": "commonjs",
-	"main": "index.js",
 	"scripts": {
 		"test": "echo \"Error: no test specified\" && exit 1"
 	},
@@ -15,6 +13,8 @@
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"eslint": "^10.2.0",
-		"globals": "^17.4.0"
+		"globals": "^17.4.0",
+		"webpack": "^5.106.2",
+		"webpack-cli": "^7.0.2"
 	}
 }
